@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vehicle Monitoring System</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>VEHICLE MONITORING</h1>
+      <div class="connection-status">
+        <span class="connection-dot"></span>
+        <span>SIMULATION CONNECTED</span>
+      </div>
+      <p>Vehicle Dashboard System</p>
+    </header>
+    <main>
+      <section class="overview">
+        <section class="speedometer-section">
+          <h2>Live Vehicle Speed</h2>
+          <div class="speedometer">
+            <div class="speedometer-inner">
+              <span id="speedometer-value">0</span>
+              <span class="speedometer-unit">km/h</span>
+            </div>
+          </div>
+          <p class="speedometer-label">CURRENT SPEED</p>
+        </section>
+        <h2>Vehicle Overview</h2>
+        <div class="cards">
+          <div class="card"><h3>Speed</h3><p id="speed">0 km/h</p></div>
+          <div class="card"><h3>Engine Temperature</h3><p id="temperature">0 °C</p></div>
+          <div class="card"><h3>Battery Voltage</h3><p id="voltage">0 V</p></div>
+          <div class="card"><h3>Fuel Level</h3><p id="fuel">0 %</p></div>
+        </div>
+      </section>
+      <section class="status">
+        <section class="history">
+          <h2>Vehicle Data History</h2>
+          <div class="table-container">
+            <table>
+              <thead><tr><th>Time</th><th>Speed</th><th>Temperature</th><th>Voltage</th><th>Fuel</th></tr></thead>
+              <tbody id="history-table"><tr><td colspan="5">No data available.</td></tr></tbody>
+            </table>
+          </div>
+          <button id="clear-history">Clear History</button>
+          <button id="export-history">Export CSV</button>
+        </section>
+        <section class="charts">
+          <h2>Vehicle Analytics</h2>
+          <div class="chart-container">
+            <div class="chart-box"><h3>Speed History (km/h)</h3><canvas id="speedChart"></canvas></div>
+            <div class="chart-box"><h3>Engine Temperature (°C)</h3><canvas id="temperatureChart"></canvas></div>
+          </div>
+        </section>
+        <h2>Vehicle Status</h2>
+        <p id="vehicle-status">System is waiting...</p>
+        <button id="start-btn">Start Simulation</button>
+        <button id="stop-btn">Stop Simulation</button>
+      </section>
+      <section class="warning">
+        <section class="vehicle-health">
+          <h2>Vehicle Health Status</h2>
+          <div class="health-cards">
+            <div class="health-card"><h3>Engine</h3><p id="engine-health">Waiting...</p></div>
+            <div class="health-card"><h3>Battery</h3><p id="battery-health">Waiting...</p></div>
+            <div class="health-card"><h3>Fuel System</h3><p id="fuel-health">Waiting...</p></div>
+          </div>
+        </section>
+        <h2>Warning System</h2>
+        <p id="warning-message">No warnings.</p>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
