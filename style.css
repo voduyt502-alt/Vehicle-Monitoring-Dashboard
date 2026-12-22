@@ -1,0 +1,348 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0b1120;
+  color: #ffffff;
+  padding: 30px;
+}
+
+header {
+  margin-bottom: 35px;
+  border-bottom: 1px solid #26334a;
+  padding-bottom: 20px;
+}
+
+header h1 {
+  color: #38bdf8;
+  font-size: 28px;
+  letter-spacing: 2px;
+}
+
+header p {
+  color: #94a3b8;
+  margin-top: 8px;
+}
+
+main {
+  max-width: 1200px;
+  margin: auto;
+}
+
+h2 {
+  margin-bottom: 20px;
+  font-size: 21px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: #172238;
+  border: 1px solid #263b5b;
+  border-radius: 12px;
+  padding: 25px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #38bdf8;
+}
+
+.card h3 {
+  color: #94a3b8;
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+
+.card p {
+  color: #38bdf8;
+  font-size: 27px;
+  font-weight: bold;
+}
+
+.status,
+.warning {
+  background: #172238;
+  border: 1px solid #263b5b;
+  border-radius: 12px;
+  padding: 25px;
+  margin-top: 30px;
+}
+
+.status p,
+.warning p {
+  color: #cbd5e1;
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 12px 22px;
+  border: none;
+  border-radius: 7px;
+  background: #0284c7;
+  color: white;
+  cursor: pointer;
+  margin-right: 10px;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #0369a1;
+}
+
+#stop-btn {
+  background: #dc2626;
+}
+
+#stop-btn:hover {
+  background: #b91c1c;
+}
+
+@media (max-width: 800px) {
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  body {
+    padding: 15px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Vehicle Analytics */
+
+.charts {
+  margin-top: 30px;
+}
+
+.chart-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.chart-box {
+  background: #172238;
+  border: 1px solid #263b5b;
+  border-radius: 12px;
+  padding: 25px;
+  min-width: 0;
+}
+
+.chart-box h3 {
+  color: #94a3b8;
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+.chart-box canvas {
+  width: 100%;
+  height: 250px;
+  display: block;
+}
+
+@media (max-width: 800px) {
+  .chart-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Vehicle Data History */
+
+.history {
+  margin-top: 30px;
+  padding: 25px;
+  background: #172238;
+  border: 1px solid #263b5b;
+  border-radius: 12px;
+}
+
+.history h2 {
+  margin-bottom: 20px;
+}
+
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px;
+}
+
+th,
+td {
+  padding: 16px;
+  text-align: center;
+  border-bottom: 1px solid #334155;
+}
+
+th {
+  color: #38bdf8;
+  background: #1e293b;
+}
+
+td {
+  color: #cbd5e1;
+}
+
+tbody tr:hover {
+  background: #24344f;
+}
+
+#clear-history {
+  margin-top: 20px;
+  background: #dc2626;
+}
+
+#clear-history:hover {
+  background: #b91c1c;
+}
+
+/* Vehicle Health Status */
+
+.vehicle-health {
+  margin-top: 30px;
+  padding: 25px;
+  background: #172238;
+  border: 1px solid #263b5b;
+  border-radius: 12px;
+}
+
+.health-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.health-card {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  padding: 22px;
+}
+
+.health-card h3 {
+  color: #94a3b8;
+  margin-bottom: 15px;
+}
+
+.health-card p {
+  color: #22c55e;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.health-card p.warning-status {
+  color: #f87171;
+}
+
+@media (max-width: 800px) {
+  .health-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Export CSV Button */
+
+#export-history {
+  margin-top: 20px;
+  margin-left: 10px;
+  background: #16a34a;
+}
+
+#export-history:hover {
+  background: #15803d;
+}
+
+/* Speedometer */
+.speedometer-section {
+  text-align: center;
+  margin: 30px 0;
+  padding: 25px;
+  background: #151b2b;
+  border-radius: 15px;
+}
+
+.speedometer-section h2 {
+  color: #ffffff;
+  margin-bottom: 25px;
+}
+
+.speedometer {
+  width: 190px;
+  height: 190px;
+  margin: auto;
+  border-radius: 50%;
+  background: conic-gradient(
+    #00d4ff 0deg,
+    #00d4ff 0deg,
+    #293449 0deg,
+    #293449 360deg
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.speedometer-inner {
+  width: 155px;
+  height: 155px;
+  border-radius: 50%;
+  background: #151b2b;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+#speedometer-value {
+  color: #00d4ff;
+  font-size: 42px;
+  font-weight: bold;
+}
+
+.speedometer-unit {
+  color: #aab4c5;
+  font-size: 14px;
+}
+
+.speedometer-label {
+  color: #aab4c5;
+  margin-top: 15px;
+  letter-spacing: 2px;
+}
+
+/* Connection Status */
+.connection-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #00e676;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+.connection-dot {
+  width: 9px;
+  height: 9px;
+  background: #00e676;
+  border-radius: 50%;
+  box-shadow: 0 0 8px #00e676;
+}
